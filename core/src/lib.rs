@@ -25,6 +25,7 @@ mod drawing;
 mod ecma_conversions;
 pub mod events;
 pub mod focus_tracker;
+pub mod host;
 pub mod font;
 mod frame_lifecycle;
 pub mod fte;
