@@ -5105,6 +5105,19 @@ dependencies = [
 ]
 
 [[package]]
+name = "ruffle_scummvm"
+version = "0.8.0"
+dependencies = [
+ "async-channel",
+ "encoding_rs",
+ "futures",
+ "ruffle_core",
+ "ruffle_render_wgpu",
+ "ruffle_video_software",
+ "url",
+]
+
+[[package]]
 name = "ruffle_socket_format"
 version = "0.8.0"
 dependencies = [

@@ -12,6 +12,7 @@ members = [
     "scanner",
 
     "exporter",
+    "scummvm",
     "exporter/integration_tests",
 
     "frontend-utils",
