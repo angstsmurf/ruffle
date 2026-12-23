@@ -450,9 +450,7 @@ pub unsafe extern "C" fn ruffle_player_set_transparent(p: *mut RufflePlayer, tra
     let rp = player!(p, ());
     catch((), || {
         let mut player = rp.player.lock().unwrap();
-        if transparent != 0 {
-            player.set_background_color(None);
-        }
+        player.set_window_mode(if transparent != 0 { "transparent" } else { "opaque" });
     })
 }
 
